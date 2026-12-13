@@ -279,9 +279,7 @@ For the first `PI_HOLD` (8) calls, only the feed-forward value is used. The sens
 
 ### 9.1 Power
 
-$
-P = V × I
-$
+$P = V × I$
 
 Power is voltage multiplied by current. With the voltage in volts and the current in milliamps, the result comes out directly in milliwatts. The code uses this for the live power reading and for the controller's feedback.
 
@@ -289,9 +287,7 @@ Power is voltage multiplied by current. With the voltage in volts and the curren
 
 Current is the rate at which electric charge flows. One ampere means one coulomb per second. If the current stays roughly constant over a short time interval Δt, the charge that moved in that interval is the current multiplied by the time.
 
-$
-Q = I × Δt
-$
+$Q = I × Δt$
 
 The firmware measures a new current every 50 ms. Each time, it multiplies the current by the real time that has passed since the last update (`delta_T`) and adds the result to a running total. Adding many small pieces together approximates the total charge that left the battery.
 
@@ -307,9 +303,7 @@ Charge is useful because it connects to battery capacity: a capacity figure in a
 
 Power is the rate at which energy is used, so energy is power multiplied by time. Since power is voltage × current, this becomes:
 
-$
-E = V × I × Δt
-$
+$E = V × I × Δt$
 
 The firmware handles it the same way as the charge. For every 50 ms interval, it multiplies the voltage, current and elapsed time, then adds the result to the running total. The unit conversion is again 10⁻⁶, giving joules:
 
@@ -333,9 +327,7 @@ Here `n` is the number of readings so far. After each update, the result equals 
 
 Every battery has some internal resistance. When current flows, a part of the voltage drops across it, so the terminal voltage sags below its no-load value. Ohm's law links the sag to the resistance:
 
-$
-R_{internal} = \frac{(V_{open} − V_{loaded})}{I}
-$
+$R_{internal} = \frac{(V_{open} − V_{loaded})}{I}$
 
 The firmware takes $V_{open}$ from the reading made just before the test starts. At the 10-second mark, it reads the loaded voltage and the current again. The voltage drop divided by the current (converted to amperes) gives the internal resistance in ohms. The calculation runs once per test.
 
@@ -359,9 +351,7 @@ The NTC and a fixed 9.8 kΩ resistor form a voltage divider. The wiring noted in
 
 The ADC returns a number from 0 to 1023. Solving the divider equation for the NTC resistance gives:
 
-$
-R_{ntc} = R_2 × (\frac{1023}{adc} − 1)
-$
+$R_{ntc} = R_2 × (\frac{1023}{adc} − 1)$
 
 The firmware adds up the ADC readings taken during one second and divides by the number of readings. This average reduces noise before the conversion.
 
@@ -369,9 +359,7 @@ The firmware adds up the ADC readings taken during one second and divides by the
 
 The relationship between an NTC's resistance and its temperature is not a straight line. A common model for it is the Beta equation:
 
-$
-\frac{1}{T} = \frac{1}{T_0} + (\frac{1}{β}) × ln(\frac{R}{R_0})
-$
+$\frac{1}{T} = \frac{1}{T_0} + (\frac{1}{β}) × ln(\frac{R}{R_0})$
 
 | Symbol | Meaning | Value in the code |
 | --- | --- | --- |
@@ -523,31 +511,30 @@ Inverse colour is the reason that "DOCTOR" appears dark on the white rectangle. 
 ---
 
 ## 15. Gallery
-
-| ![Boot](images/boot%20Logo.jpg) | ![Offline](images/offline.jpg) |
+| <img src="images/boot%20Logo.jpg" alt="Boot" width="400"> | <img src="images/offline.jpg" alt="Offline" width="400"> |
 | :---: | :---: |
 | _Boot Up Logo_ | _`Offline`: Source is not Present_ |
 
-| ![Tuning](images/tune.jpg) | ![Ready to Start](images/begin.jpg) |
+| <img src="images/tune.jpg" alt="Tuning" width="400"> | <img src="images/begin.jpg" alt="Begin" width="400"> |
 | :---: | :---: |
 | _`Tuning`: Getting an average offset current_ | _Ready to Begin the Test_ |
 
-| ![Boot](images/engage.jpg) | ![Offline](images/live.jpg) |
+| <img src="images/engage.jpg" alt="Engaging" width="400"> | <img src="images/live.jpg" alt="Live" width="400"> |
 | :---: | :---: |
 | _Engaging the load to the source_ | _Live Measurement Update_ |
 
-| ![Tuning](images/compute.jpg) | ![Ready to Start](images/result1.jpg) |
+| <img src="images/compute.jpg" alt="Compute" width="400"> | <img src="images/result1.jpg" alt="First Result Page" width="400"> |
 | :---: | :---: |
 | _Computing Final Values_ | _First Result page out of 4 pages_ |
 
-| ![Boot](images/result2.jpg) | ![Offline](images/result3.jpg) |
+| <img src="images/result2.jpg" alt="Second Result Page" width="400"> | <img src="images/result3.jpg" alt="Third Result Page" width="400"> |
 | :---: | :---: |
 | _Second Result page out of 4 pages_ | _Third Result page out of 4 pages_ |
 
-| ![Tuning](images/result4.jpg) | ![Ready to Start](images/iFault.jpg) |
+| <img src="images/result4.jpg" alt="Fourth Result Page" width="400"> | <img src="images/iFault.jpg" alt="Current Fault" width="400"> |
 | :---: | :---: |
-| _Fourth Result page out of 4 pages_ | _Current Fault_ |
+| _Fourth Result page out of 4 pages_ | _Current Fault Triggered_ |
 
-| ![Tuning](images/pFault.jpg) | ![Ready to Start](images/tFault.jpg) |
+| <img src="images/pFault.jpg" alt="Power Fault"> | <img src="images/tFault.jpg" alt="Temp. Fault" width="400"> |
 | :---: | :---: |
-| _Power Fault_ | _Temperature Fault_ |
+| _Bad Power setpoint triggered_ | _Over-Heat_ |

@@ -535,6 +535,6 @@ Inverse colour is the reason that "DOCTOR" appears dark on the white rectangle. 
 | :---: | :---: |
 | _Fourth Result page out of 4 pages_ | _Current Fault Triggered_ |
 
-| <img src="images/pFault.jpg" alt="Power Fault"> | <img src="images/tFault.jpg" alt="Temp. Fault" width="400"> |
+| <img src="images/pFault.jpg" alt="Power Fault" width="400"> | <img src="images/tFault.jpg" alt="Temp. Fault" width="400"> |
 | :---: | :---: |
 | _Bad Power setpoint triggered_ | _Over-Heat_ |

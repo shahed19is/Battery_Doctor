@@ -1,0 +1,26 @@
+var group___functions =
+[
+    [ "average_current", "group___functions.html#gaa36cf12519f6d21d59e9ff43d335d048", null ],
+    [ "bootUpLogo", "group___functions.html#ga988f7e2e164fb1c203547bf1e858a42a", null ],
+    [ "drawHeader", "group___functions.html#gacd554cb2efdf9d085573f58441f9431a", null ],
+    [ "drawResultsHeader", "group___functions.html#ga94d97b57dc486326b327399ca47b7b80", null ],
+    [ "firstPage", "group___functions.html#ga93cc9f9336c2254bd9cc32baf847d204", null ],
+    [ "getTemperature", "group___functions.html#gaad8351c1bfcea0d9e7f3a05f2b001b0d", null ],
+    [ "isSourcePresent", "group___functions.html#gadfcd54776be5860d0ff7b037646be73f", null ],
+    [ "ledDriver", "group___functions.html#gaaa681441a097422f3b29babe2e3f31b8", null ],
+    [ "piDriver", "group___functions.html#gaede4cddf3a907c0d6467a4db3cb051be", null ],
+    [ "prePage", "group___functions.html#gab0b67b15bca83afcfa9f57d27162805d", null ],
+    [ "resetAll", "group___functions.html#gac6cb48261b2055e553b6efbafed4197b", null ],
+    [ "resultPage1", "group___functions.html#gace73340b444f1f19b9499510f7002580", null ],
+    [ "resultPage2", "group___functions.html#gadb5e14c1af78fb63f05810225f35e945", null ],
+    [ "resultPage3", "group___functions.html#ga8f50c5344c3b20833eddd22e9a4a3f02", null ],
+    [ "resultPage4", "group___functions.html#ga9b931eb11d354b236423a68b1f50b71f", null ],
+    [ "scanFaults", "group___functions.html#ga2a2321c2573a50d39b4ba35efdcf7c91", null ],
+    [ "setINA219", "group___functions.html#ga1472d54d59d176d7381309afb4e646a7", null ],
+    [ "setOLED", "group___functions.html#ga9e1dd9d5b1cd49f9c0837e63882431d0", null ],
+    [ "showEnergy", "group___functions.html#gadb1f541f1f966473f729734335c28e38", null ],
+    [ "showResults", "group___functions.html#ga7c24fb147c069b3780ed990f6c63977d", null ],
+    [ "showVoltage", "group___functions.html#ga2b8e564ef83a98f2bd18d4471664ed34", null ],
+    [ "startPage", "group___functions.html#ga3379910bd5a998cd50d8826ceaf2399d", null ],
+    [ "updateScreen", "group___functions.html#ga192a0a30e5705be3b2800eb7172aa6d4", null ]
+];
